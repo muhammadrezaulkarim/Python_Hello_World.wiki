@@ -1,10 +1,10 @@
 Remote debugging with Microsoft visual Studio code and ptvsd debugger
 
-***To run the sample program in a Docker container***
+***command to run the sample program in a Docker container***
 
 docker run -it -p 8082:8082 -p 5678:5678 mrkcse/python_hello_world_remote_debugging
 
-***python_hello_world_remote_debugging is the image name***
+python_hello_world_remote_debugging is the image name
 
 
 ***Use Visual studio code for remote debugging ***
