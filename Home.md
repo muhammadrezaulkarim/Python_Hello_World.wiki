@@ -9,7 +9,7 @@ python_hello_world_remote_debugging is the image name
 
 ***Use Visual studio code for remote debugging ***
 
-*** Enter the input in the container terminal***
+*** Enter the necessary inputs in the container terminal***
 
 
 Remote debugging debug configuration:
