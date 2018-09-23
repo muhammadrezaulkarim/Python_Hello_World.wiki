@@ -11,6 +11,9 @@ python_hello_world_remote_debugging is the image name
 
 *** Enter the necessary inputs in the container terminal***
 
+*** The first four lines of the program PythonHelloWorld.py (realted to the ptvsd debugger)
+needs to be disabled on the visual studio code side)
+
 
 Remote debugging debug configuration:
 ....................................
